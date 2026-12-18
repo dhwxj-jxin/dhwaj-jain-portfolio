@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Japan × Schiaparelli</title>
+  <desc id="desc">A fashion concept joining Japanese restraint with surrealist couture maximalism.</desc>
+  <defs>
+    <pattern id="grain" width="120" height="120" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="12" r="1" fill="#fff2f3" opacity=".2"/><circle cx="70" cy="43" r=".8" fill="#8c0f15" opacity=".2"/>
+      <circle cx="36" cy="91" r=".8" fill="#fff2f3" opacity=".18"/><circle cx="106" cy="111" r="1" fill="#8c0f15" opacity=".18"/>
+    </pattern>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2f3"/><stop offset=".45" stop-color="#8c0f15"/><stop offset="1" stop-color="#fff2f3"/></linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#e3666c"/>
+  <rect width="1280" height="720" fill="url(#grain)"/>
+  <path d="M62 68H1218M62 652H1218" stroke="#8c0f15" stroke-width="2" opacity=".65"/>
+  <text x="70" y="111" fill="#8c0f15" font-family="Arial,sans-serif" font-size="19" letter-spacing="7">CASE 04 / CULTURAL FUSION</text>
+  <circle cx="949" cy="351" r="218" fill="#fff2f3"/>
+  <circle cx="949" cy="351" r="194" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="949" cy="351" r="161" fill="none" stroke="#8c0f15" stroke-width="1.5" opacity=".45"/>
+  <path d="M949 176c-85 0-154 69-154 154s69 154 154 154 154-69 154-154-69-154-154-154Z" fill="none" stroke="#8c0f15" stroke-width="3"/>
+  <path d="M949 211c-43 43-65 82-65 119 0 36 27 62 65 62s65-26 65-62c0-37-22-76-65-119Z" fill="#e3666c" stroke="#8c0f15" stroke-width="4"/>
+  <ellipse cx="949" cy="330" rx="46" ry="28" fill="#fff2f3" stroke="#8c0f15" stroke-width="3"/>
+  <circle cx="949" cy="330" r="12" fill="#8c0f15"/><circle cx="953" cy="326" r="4" fill="#fff2f3"/>
+  <path d="M949 391v52m-31-26h62" stroke="#8c0f15" stroke-width="3"/>
+  <g fill="none" stroke="#8c0f15" stroke-width="3" opacity=".88">
+    <path d="M255 445a176 176 0 0 1 352 0Z" fill="#fff2f3"/>
+    <path d="M431 445V269M431 445l-88-151M431 445l-151-88M431 445l88-151M431 445l151-88M431 445l-30-171M431 445l30-171"/>
+    <path d="M255 445h352" stroke="url(#gold)" stroke-width="8"/>
+  </g>
+  <circle cx="431" cy="445" r="11" fill="#8c0f15"/>
+  <text x="70" y="535" fill="#fff2f3" font-family="Georgia,serif" font-size="67" letter-spacing="-2">JAPAN ×</text>
+  <text x="70" y="607" fill="#fff2f3" font-family="Georgia,serif" font-size="67" font-style="italic" letter-spacing="-2">SCHIAPARELLI</text>
+  <text x="70" y="687" fill="#8c0f15" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">QUIET FORM / SURREAL EXCESS</text>
+  <text x="1212" y="121" fill="#8c0f15" font-family="serif" font-size="37" text-anchor="end">夢</text>
+</svg>
