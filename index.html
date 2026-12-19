@@ -3507,68 +3507,67 @@ button.ss-glass { padding: 0; text-align: left; cursor: pointer; width: 100%; }
 
  <!-- ================= ABOUT ================= -->
 <section class="view" id="v-about" aria-label="About">
-  <div class="col-span about-hero" style="display:flex; flex-direction:column; gap:36px;">
+  <div class="col-span about-hero" style="display:flex; flex-direction:row; align-items:flex-start; justify-content:space-between; gap:clamp(28px, 4vw, 64px); flex-wrap:wrap;">
 
-    <!-- POPULATED SURREALIST PORTAL STAGE (Moved to Top) -->
-    <div class="c-r5 about-portal" id="aboutPlates" style="width:100%; order:1;">
-      <!-- Floating Illustrated Cloud Crossing Top-Left of Portal -->
-      <img class="about-cloud-motif" src="gold-cloud.png" alt="" aria-hidden="true">
+  <!-- LEFT COLUMN: TEXT -->
+  <div class="c-l4 about-copy" style="position:relative; flex:1 1 460px; min-width:0; order:1;">
+    <h1 class="mega narrow" style="font-size:clamp(54px,9vw,132px)">DHWAJ<br>JAIN</h1>
+    <div class="lab blue" style="margin-top:10px">CREATIVE DIRECTOR</div>
+    <h2 class="about-positioning"><strong>Creative director building luxury and fashion brand worlds</strong>, from concept and visual identity to campaign, production and operations.</h2>
+    <p class="about-subheading">From runway to brand worlds, I build visuals that feel, think, and sell.</p>
 
-      <!-- Main Magritte Arched Doorway -->
-      <figure class="plate" style="margin:0">
-        <img src="./personal styling/dhwaj-standing.jpeg" alt="Portrait of Dhwaj Jain">
-        <figcaption class="plate-cap cap">FIG 01 // DHWAJ JAIN · PUNE</figcaption>
-      </figure>
+    <p class="serifless-body" style="margin-top:16px; text-align:justify;">I’m <strong>Dhwaj Jain</strong>, an aspiring <strong>creative director based in Pune, India</strong>. My practice connects <strong>fashion storytelling and visual identity</strong> with campaign development, show production, and the <strong>operational decisions</strong> that bring a brand world to an audience.</p>
 
-      <!-- Suspended Backstage Proof Plate (Bottom-Right Overlap) -->
-      <figure class="about-sat-plate" aria-label="Backstage styling direction">
-        <img src="./personal styling/red suit.jpeg" alt="Personal styling" loading="lazy">
-        <figcaption>Personal // STYLING</figcaption>
-      </figure>
+    <p class="serifless-body" style="margin-top:10px; text-align:justify;">As <strong>President of the FLAME Fashion Club 2025–26</strong>, I led productions including <i>The Phantom of the Opera</i> and <i>Rise of Feminism: From Draupadi to Durga</i>, alongside the <strong>Spring Summer 2026 show</strong>. I enjoy the whole process—from the <strong>first moodboard to the last backstage adjustment</strong>.</p>
 
-      <!-- Floating Thread-Red Horizon Seal (Bottom-Left Overlap) -->
-      <div class="about-sat-seal" aria-hidden="true">
-        <svg viewBox="0 0 110 60">
-          <path d="M 6 30 Q 55 2 104 30 Q 55 58 6 30 Z" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
-          <circle class="about-eye-pupil" cx="55" cy="30" r="13" fill="var(--thread)"/>
-          <circle class="about-eye-pupil" cx="55" cy="30" r="5.5" fill="var(--ink)"/>
-          <circle cx="51" cy="26" r="1.8" fill="var(--paper)"/>
-        </svg>
-      </div>
+    <p class="serifless-body" style="margin-top:10px; text-align:justify;"><strong>Why luxury brand management:</strong> My creative work connects <strong>positioning, visual identity and consumer experience</strong> with the practical work of production. Leading student fashion shows has made me attentive to how creative decisions depend on <strong>teams, time, resources and audience context</strong>. I want to build a stronger understanding of <strong>luxury brand strategy, research, marketing, finance, technology and supply chains</strong>, and apply that learning to coherent brand experiences.</p>
+
+    <!-- QUIRKY EDITORIAL RESUME DOWNLOAD BUTTON -->
+    <div class="resume-ticket-wrap" style="margin-top:22px">
+      <a class="resume-ticket" href="./Dhwaj_Jain_Resume.pdf" download="Dhwaj_Jain_Resume.pdf" aria-label="Download Dhwaj Jain's Resume PDF">
+        <span class="rt-tag">CV // 2026</span>
+        <span class="rt-label">
+          <span class="rt-text-default">TAKE THE PAPER TRAIL</span>
+          <span class="rt-text-hover">DOWNLOAD PDF (2 PAGES)</span>
+        </span>
+        <span class="rt-arrow" aria-hidden="true">↓</span>
+      </a>
     </div>
 
-    <!-- COPY (Below Photos, Justified, Key Points Emboldened) -->
-    <div class="c-l4 about-copy" style="position:relative; width:100%; max-width:780px; order:2;">
-      <h1 class="mega narrow" style="font-size:clamp(54px,9vw,132px)">DHWAJ<br>JAIN</h1>
-      <div class="lab blue" style="margin-top:10px">CREATIVE DIRECTOR</div>
-      <h2 class="about-positioning"><strong>Creative director building luxury and fashion brand worlds</strong>, from concept and visual identity to campaign, production and operations.</h2>
-      <p class="about-subheading">From runway to brand worlds, I build visuals that feel, think, and sell.</p>
-
-      <p class="serifless-body" style="margin-top:16px; text-align:justify;">I’m <strong>Dhwaj Jain</strong>, an aspiring <strong>creative director based in Pune, India</strong>. My practice connects <strong>fashion storytelling and visual identity</strong> with campaign development, show production, and the <strong>operational decisions</strong> that bring a brand world to an audience.</p>
-
-      <p class="serifless-body" style="margin-top:10px; text-align:justify;">As <strong>President of the FLAME Fashion Club 2025–26</strong>, I led productions including <i>The Phantom of the Opera</i> and <i>Rise of Feminism: From Draupadi to Durga</i>, alongside the <strong>Spring Summer 2026 show</strong>. I enjoy the whole process—from the <strong>first moodboard to the last backstage adjustment</strong>.</p>
-
-      <p class="serifless-body" style="margin-top:10px; text-align:justify;"><strong>Why luxury brand management:</strong> My creative work connects <strong>positioning, visual identity and consumer experience</strong> with the practical work of production. Leading student fashion shows has made me attentive to how creative decisions depend on <strong>teams, time, resources and audience context</strong>. I want to build a stronger understanding of <strong>luxury brand strategy, research, marketing, finance, technology and supply chains</strong>, and apply that learning to coherent brand experiences.</p>
-
-      <!-- QUIRKY EDITORIAL RESUME DOWNLOAD BUTTON -->
-      <div class="resume-ticket-wrap" style="margin-top:22px">
-        <a class="resume-ticket" href="./Dhwaj_Jain_Resume.pdf" download="Dhwaj_Jain_Resume.pdf" aria-label="Download Dhwaj Jain's Resume PDF">
-          <span class="rt-tag">CV // 2026</span>
-          <span class="rt-label">
-            <span class="rt-text-default">TAKE THE PAPER TRAIL</span>
-            <span class="rt-text-hover">DOWNLOAD PDF (2 PAGES)</span>
-          </span>
-          <span class="rt-arrow" aria-hidden="true">↓</span>
-        </a>
-      </div>
-
-<div class="hand" style="margin-top:18px">the clothes are the last thing i make</div>
-      <div class="hand" style="margin-top:18px">the clothes are the last thing i make</div>
-    </div>
-
-    <div class="about-horizon" aria-hidden="true"></div>
-    <span class="about-floating" aria-hidden="true"></span>
+    <div class="hand" style="margin-top:18px">the clothes are the last thing i make</div>
   </div>
+
+  <!-- RIGHT COLUMN: PHOTOS (Top-Aligned) -->
+  <div class="c-r5 about-portal" id="aboutPlates" style="flex:0 0 42%; max-width:520px; min-width:280px; align-self:flex-start; margin-top:0; order:2;">
+    <!-- Floating Illustrated Cloud Crossing Top-Left of Portal -->
+    <img class="about-cloud-motif" src="gold-cloud.png" alt="" aria-hidden="true">
+
+    <!-- Main Magritte Arched Doorway -->
+    <figure class="plate" style="margin:0">
+      <img src="./personal styling/dhwaj-standing.jpeg" alt="Portrait of Dhwaj Jain">
+      <figcaption class="plate-cap cap">FIG 01 // DHWAJ JAIN · PUNE</figcaption>
+    </figure>
+
+    <!-- Suspended Backstage Proof Plate (Bottom-Right Overlap) -->
+    <figure class="about-sat-plate" aria-label="Backstage styling direction">
+      <img src="./personal styling/red suit.jpeg" alt="Personal styling" loading="lazy">
+      <figcaption>Personal // STYLING</figcaption>
+    </figure>
+
+    <!-- Floating Thread-Red Horizon Seal (Bottom-Left Overlap) -->
+    <div class="about-sat-seal" aria-hidden="true">
+      <svg viewBox="0 0 110 60">
+        <path d="M 6 30 Q 55 2 104 30 Q 55 58 6 30 Z" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
+        <circle class="about-eye-pupil" cx="55" cy="30" r="13" fill="var(--thread)"/>
+        <circle class="about-eye-pupil" cx="55" cy="30" r="5.5" fill="var(--ink)"/>
+        <circle cx="51" cy="26" r="1.8" fill="var(--paper)"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="about-horizon" aria-hidden="true"></div>
+  <span class="about-floating" aria-hidden="true"></span>
+</div>
 
   <section class="about-application-details" aria-label="Application details to complete">
     <b>APPLICATION DETAILS</b>
