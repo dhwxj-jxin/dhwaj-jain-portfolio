@@ -615,6 +615,98 @@ nav.primary a[aria-current="page"]{color:var(--cobalt)}
 .rot-l{transform:rotate(-1.6deg)} .rot-r{transform:rotate(1.4deg)} .rot-l2{transform:rotate(-3.1deg)} .rot-r2{transform:rotate(2.6deg)}
 .overflow-guard{overflow-x:clip}
 
+.resume-ticket-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.resume-ticket {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 18px 11px 12px;
+  background: #F1E1CD;
+  color: #171313;
+  border: 1.5px solid #171313;
+  box-shadow: 4px 4px 0 #521219;
+  text-decoration: none;
+  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+              background 0.22s ease,
+              color 0.22s ease;
+}
+
+.resume-ticket .rt-tag {
+  padding: 3px 7px;
+  background: #521219;
+  color: #F1E1CD;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  border-radius: 2px;
+}
+
+.resume-ticket .rt-label {
+  position: relative;
+  display: inline-grid;
+  overflow: hidden;
+  line-height: 1.3;
+}
+
+.resume-ticket .rt-text-default,
+.resume-ticket .rt-text-hover {
+  grid-area: 1 / 1;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+}
+
+.resume-ticket .rt-text-hover {
+  transform: translateY(115%);
+  opacity: 0;
+}
+
+.resume-ticket .rt-arrow {
+  display: inline-block;
+  font-size: 14px;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Quirky Hover & Press States */
+.resume-ticket:hover {
+  background: #521219;
+  color: #F1E1CD;
+  transform: translate(-2px, -3px) rotate(-1.2deg);
+  box-shadow: 7px 7px 0 #171313;
+}
+
+.resume-ticket:hover .rt-tag {
+  background: #F1E1CD;
+  color: #521219;
+}
+
+.resume-ticket:hover .rt-text-default {
+  transform: translateY(-115%);
+  opacity: 0;
+}
+
+.resume-ticket:hover .rt-text-hover {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.resume-ticket:hover .rt-arrow {
+  transform: translateY(3px);
+}
+
+.resume-ticket:active {
+  transform: translate(2px, 2px) rotate(0deg);
+  box-shadow: 1px 1px 0 #171313;
+}
+
 /* ============================================================
    PHANTOM — EDITORIAL COUTURE SYSTEM
    Inspired by the supplied Phantom reference language:
@@ -3413,63 +3505,84 @@ button.ss-glass { padding: 0; text-align: left; cursor: pointer; width: 100%; }
     <div class="researchwall" id="archiveWall"></div>
   </section>
 
-  <!-- ================= ABOUT ================= -->
-  <section class="view" id="v-about" aria-label="About">
-    <div class="col-span about-hero">
-      <div class="c-l4 about-copy" style="position:relative">
-        <h1 class="mega narrow" style="font-size:clamp(54px,9vw,132px)">DHWAJ<br>JAIN</h1>
-        <div class="lab blue" style="margin-top:10px">CREATIVE DIRECTOR</div>
-        <h2 class="about-positioning">Creative director building luxury and fashion brand worlds, from concept and visual identity to campaign, production and operations.</h2>
-        <p class="about-subheading">From runway to brand worlds, I build visuals that feel, think, and sell.</p>
-        <p class="serifless-body" style="margin-top:16px">I’m Dhwaj Jain, an aspiring creative director based in Pune, India. My practice connects fashion storytelling and visual identity with campaign development, show production, and the operational decisions that bring a brand world to an audience.</p>
-        <p class="serifless-body" style="margin-top:10px">As President of the FLAME Fashion Club 202-26, I led productions including <i>The Phantom of the Opera</i> and <i>Rise of Feminism: From Draupadi to Durga</i>, alongside the Spring Summer 2026 show. I enjoy the whole process—from the first moodboard to the last backstage adjustment.</p>
-        <p class="serifless-body" style="margin-top:10px">Why luxury brand management: My creative work connects positioning, visual identity and consumer experience with the practical work of production. Leading student fashion shows has made me attentive to how creative decisions depend on teams, time, resources and audience context. I want to build a stronger understanding of luxury brand strategy, research, marketing, finance, technology and supply chains, and apply that learning to coherent brand experiences.</p>
-        <div class="hand" style="margin-top:18px">the clothes are the last thing i make</div>
+ <!-- ================= ABOUT ================= -->
+<section class="view" id="v-about" aria-label="About">
+  <div class="col-span about-hero" style="display:flex; flex-direction:column; gap:36px;">
+
+    <!-- POPULATED SURREALIST PORTAL STAGE (Moved to Top) -->
+    <div class="c-r5 about-portal" id="aboutPlates" style="width:100%; order:1;">
+      <!-- Floating Illustrated Cloud Crossing Top-Left of Portal -->
+      <img class="about-cloud-motif" src="gold-cloud.png" alt="" aria-hidden="true">
+
+      <!-- Main Magritte Arched Doorway -->
+      <figure class="plate" style="margin:0">
+        <img src="./personal styling/dhwaj-standing.jpeg" alt="Portrait of Dhwaj Jain">
+        <figcaption class="plate-cap cap">FIG 01 // DHWAJ JAIN · PUNE</figcaption>
+      </figure>
+
+      <!-- Suspended Backstage Proof Plate (Bottom-Right Overlap) -->
+      <figure class="about-sat-plate" aria-label="Backstage styling direction">
+        <img src="./personal styling/red suit.jpeg" alt="Personal styling" loading="lazy">
+        <figcaption>Personal // STYLING</figcaption>
+      </figure>
+
+      <!-- Floating Thread-Red Horizon Seal (Bottom-Left Overlap) -->
+      <div class="about-sat-seal" aria-hidden="true">
+        <svg viewBox="0 0 110 60">
+          <path d="M 6 30 Q 55 2 104 30 Q 55 58 6 30 Z" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
+          <circle class="about-eye-pupil" cx="55" cy="30" r="13" fill="var(--thread)"/>
+          <circle class="about-eye-pupil" cx="55" cy="30" r="5.5" fill="var(--ink)"/>
+          <circle cx="51" cy="26" r="1.8" fill="var(--paper)"/>
+        </svg>
       </div>
-    
-      <!-- POPULATED SURREALIST PORTAL STAGE -->
-      <div class="c-r5 about-portal" id="aboutPlates">
-        <!-- Floating Illustrated Cloud Crossing Top-Left of Portal -->
-        <img class="about-cloud-motif" src="gold-cloud.png" alt="" aria-hidden="true">
-      
-        <!-- Main Magritte Arched Doorway (Uses your existing .plate CSS!) -->
-        <figure class="plate" style="margin:0">
-          <img src="./personal styling/dhwaj-standing.jpeg" alt="Portrait of Dhwaj Jain">
-          <figcaption class="plate-cap cap">FIG 01 // DHWAJ JAIN · PUNE</figcaption>
-        </figure>
-      
-        <!-- Suspended Backstage Proof Plate (Bottom-Right Overlap) -->
-        <figure class="about-sat-plate" aria-label="Backstage styling direction">
-          <img src="./personal styling/red suit.jpeg" alt="Personal styling" loading="lazy">
-          <figcaption>Personal // STYLING</figcaption>
-        </figure>
-      
-        <!-- Floating Thread-Red Horizon Seal (Bottom-Left Overlap) -->
-        <div class="about-sat-seal" aria-hidden="true">
-          <svg viewBox="0 0 110 60">
-            <path d="M 6 30 Q 55 2 104 30 Q 55 58 6 30 Z" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
-            <circle class="about-eye-pupil" cx="55" cy="30" r="13" fill="var(--thread)"/>
-            <circle class="about-eye-pupil" cx="55" cy="30" r="5.5" fill="var(--ink)"/>
-            <circle cx="51" cy="26" r="1.8" fill="var(--paper)"/>
-          </svg>
-        </div>
-      </div>
-    
-      <div class="about-horizon" aria-hidden="true"></div>
-      <span class="about-floating" aria-hidden="true"></span>
     </div>
-    <section class="about-application-details" aria-label="Application details to complete">
-        <b>APPLICATION DETAILS</b>
-        <p>Academic record and degree title: BSC Data Science & Economics, FLAME University, Pune — 8.3/10, Graduated in May 2026/p>
-   </section>
-    <div class="about-journey" id="aboutJourney">
+
+    <!-- COPY (Below Photos, Justified, Key Points Emboldened) -->
+    <div class="c-l4 about-copy" style="position:relative; width:100%; max-width:780px; order:2;">
+      <h1 class="mega narrow" style="font-size:clamp(54px,9vw,132px)">DHWAJ<br>JAIN</h1>
+      <div class="lab blue" style="margin-top:10px">CREATIVE DIRECTOR</div>
+      <h2 class="about-positioning"><strong>Creative director building luxury and fashion brand worlds</strong>, from concept and visual identity to campaign, production and operations.</h2>
+      <p class="about-subheading">From runway to brand worlds, I build visuals that feel, think, and sell.</p>
+
+      <p class="serifless-body" style="margin-top:16px; text-align:justify;">I’m <strong>Dhwaj Jain</strong>, an aspiring <strong>creative director based in Pune, India</strong>. My practice connects <strong>fashion storytelling and visual identity</strong> with campaign development, show production, and the <strong>operational decisions</strong> that bring a brand world to an audience.</p>
+
+      <p class="serifless-body" style="margin-top:10px; text-align:justify;">As <strong>President of the FLAME Fashion Club 2025–26</strong>, I led productions including <i>The Phantom of the Opera</i> and <i>Rise of Feminism: From Draupadi to Durga</i>, alongside the <strong>Spring Summer 2026 show</strong>. I enjoy the whole process—from the <strong>first moodboard to the last backstage adjustment</strong>.</p>
+
+      <p class="serifless-body" style="margin-top:10px; text-align:justify;"><strong>Why luxury brand management:</strong> My creative work connects <strong>positioning, visual identity and consumer experience</strong> with the practical work of production. Leading student fashion shows has made me attentive to how creative decisions depend on <strong>teams, time, resources and audience context</strong>. I want to build a stronger understanding of <strong>luxury brand strategy, research, marketing, finance, technology and supply chains</strong>, and apply that learning to coherent brand experiences.</p>
+
+      <!-- QUIRKY EDITORIAL RESUME DOWNLOAD BUTTON -->
+      <div class="resume-ticket-wrap" style="margin-top:22px">
+        <a class="resume-ticket" href="./Dhwaj_Jain_Resume.pdf" download="Dhwaj_Jain_Resume.pdf" aria-label="Download Dhwaj Jain's Resume PDF">
+          <span class="rt-tag">CV // 2026</span>
+          <span class="rt-label">
+            <span class="rt-text-default">TAKE THE PAPER TRAIL</span>
+            <span class="rt-text-hover">DOWNLOAD PDF (2 PAGES)</span>
+          </span>
+          <span class="rt-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+
+<div class="hand" style="margin-top:18px">the clothes are the last thing i make</div>
+      <div class="hand" style="margin-top:18px">the clothes are the last thing i make</div>
+    </div>
+
+    <div class="about-horizon" aria-hidden="true"></div>
+    <span class="about-floating" aria-hidden="true"></span>
+  </div>
+
+  <section class="about-application-details" aria-label="Application details to complete">
+    <b>APPLICATION DETAILS</b>
+    <p><strong>Academic record and degree title:</strong> B.Sc. Data Science &amp; Economics, FLAME University, Pune — 8.3/10, Graduated in May 2026</p>
+  </section>
+
+  <div class="about-journey" id="aboutJourney">
     <svg class="about-journey-thread" aria-hidden="true"><path class="about-journey-base"/><path class="about-journey-glow"/><path id="aboutJourneyPath"/><g class="about-journey-nodes"></g></svg>
     <svg class="about-melt" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12 C140 12 135 22 260 18 S390 13 470 21 S560 39 620 20 S720 12 780 17 S850 57 910 25 S1015 10 1060 19 S1140 34 1200 16"/><path class="melt-red" d="M0 16 C160 16 140 25 260 21 S400 18 480 25 S560 43 620 24 S720 16 780 21 S850 61 910 29 S1015 14 1060 23 S1140 38 1200 20"/></svg>
     <div class="about-journey-stops" aria-label="Creative journey milestones">
-      <article><div class="about-stop-copy"><small>01 / FIRST EXPERIMENTS</small><h2>Clothes as possibility</h2><p>I started by layering pieces in unexpected ways. At FLAME, logistics work drew me into the Fashion Club—and closer to the creative decisions behind each show.</p></div><figure><img src="Spring%20Summer/spring-1.jpg" alt="Early Spring Summer styling direction" loading="lazy"></figure></article>
-      <article><div class="about-stop-copy"><small>02 / STORY WORLDS</small><h2>From backstage to direction</h2><p>As I moved from club operations to the Executive Committee, I began shaping characters, moodboards, styling, music and choreography as one connected language.</p></div><figure><img src="spring_ffc-57.jpg" alt="FLAME Fashion Club Spring Summer show" loading="lazy"></figure></article>
-      <article><div class="about-stop-copy"><small>03 / LEADERSHIP</small><h2>Making the vision happen</h2><p>As Secretary and then President, I brought teams and departments together to deliver productions under tight time and budget constraints.</p></div><figure><img src="Phantom%20of%20the%20Opera/iCloud%20Photos%20from%20Dhwaj%20Jain/backstage.jpg" alt="Backstage production work for The Phantom of the Opera" loading="lazy"></figure></article>
-      <article><div class="about-stop-copy"><small>04 / CREATIVE DIRECTION</small><h2>Worlds with a point of view</h2><p>Today I work across fashion, storytelling, branding and visual communication—building experiences that make culture feel present and personal.</p></div><figure><img src="Rise%20of%20Feminism/final%20formation%2001.jpg" alt="Rise of Feminism final formation" loading="lazy"></figure></article>
+      <article><div class="about-stop-copy"><small>01 / FIRST EXPERIMENTS</small><h2>Clothes as possibility</h2><p style="text-align:justify;">I started by <strong>layering pieces in unexpected ways</strong>. At FLAME, logistics work drew me into the Fashion Club—and closer to the <strong>creative decisions behind each show</strong>.</p></div><figure><img src="Spring%20Summer/spring-1.jpg" alt="Early Spring Summer styling direction" loading="lazy"></figure></article>
+      <article><div class="about-stop-copy"><small>02 / STORY WORLDS</small><h2>From backstage to direction</h2><p style="text-align:justify;">As I moved from <strong>club operations to the Executive Committee</strong>, I began shaping <strong>characters, moodboards, styling, music and choreography</strong> as one connected language.</p></div><figure><img src="spring_ffc-57.jpg" alt="FLAME Fashion Club Spring Summer show" loading="lazy"></figure></article>
+      <article><div class="about-stop-copy"><small>03 / LEADERSHIP</small><h2>Making the vision happen</h2><p style="text-align:justify;">As <strong>Secretary and then President</strong>, I brought teams and departments together to deliver productions under <strong>tight time and budget constraints</strong>.</p></div><figure><img src="Phantom%20of%20the%20Opera/iCloud%20Photos%20from%20Dhwaj%20Jain/backstage.jpg" alt="Backstage production work for The Phantom of the Opera" loading="lazy"></figure></article>
+      <article><div class="about-stop-copy"><small>04 / CREATIVE DIRECTION</small><h2>Worlds with a point of view</h2><p style="text-align:justify;">Today I work across <strong>fashion, storytelling, branding and visual communication</strong>—building experiences that make culture feel <strong>present and personal</strong>.</p></div><figure><img src="Rise%20of%20Feminism/final%20formation%2001.jpg" alt="Rise of Feminism final formation" loading="lazy"></figure></article>
     </div>
     <div class="band"><span class="n">A/01</span><span class="t">Creative Practice</span><span class="f">EIGHT DISCIPLINES</span></div>
     <div class="practice" id="practiceGrid"></div>
@@ -3477,19 +3590,17 @@ button.ss-glass { padding: 0; text-align: left; cursor: pointer; width: 100%; }
     <div class="band"><span class="n">A/02</span><span class="t">Selected Work</span><span class="f">2 CASE FILES OPEN · 20 IN THE INDEX</span></div>
     <div id="selList" style="margin-top:6px"></div>
     <div style="margin-top:20px"><button class="lab blue sr-all" data-go="index">ALL 20 FILES →</button></div>
-    <div class="about-journey-finale" id="about-contact"><span>THE NEXT CHAPTER</span><h2>Still <em>in the making.</em></h2><p>Fashion, story, image and brand—one evolving practice.</p><p class="available-line">Available for: [ADD: roles, projects, and start date]</p><a class="application-contact" href="mailto:dhwaj.jain2040@gmail.com">Contact Dhwaj ↗</a><p class="contact-placeholders">WhatsApp: [ADD: phone or WhatsApp] · LinkedIn: [ADD: LinkedIn profile]</p></div>
-    </div>
-  </section>
-
-  <div class="colophon">
-    <p>DHWAJ JAIN — ARCHIVE / BUILD 001 / PUNE IN</p>
-    <p>SET IN ARCHIVO &amp; SPLINE SANS MONO</p>
-    <p id="clock">--:--:--</p>
-    <p><a href="mailto:dhwaj.jain2040@gmail.com">CONTACT / dhwaj.jain2040@gmail.com</a></p>
-    <p>WHATSAPP / +91 9049806128 ·<a href="https://www.linkedin.com/in/dhwaj-jain-dj2036/">LINKEDIN</p>
+    <div class="about-journey-finale" id="about-contact"><span>THE NEXT CHAPTER</span><h2>Still <em>in the making.</em></h2><p>Fashion, story, image and brand—one evolving practice.</p><p class="available-line">Available for: [ADD: roles, projects, and start date]</p><a class="application-contact" href="mailto:dhwaj.jain2040@gmail.com">Contact Dhwaj ↗</a><p class="contact-placeholders">WHATSAPP / +91 9049806128 · <a href="https://www.linkedin.com/in/dhwaj-jain-dj2036/">LINKEDIN</a></p></div>
   </div>
-</div>
+</section>
 
+<div class="colophon">
+  <p>DHWAJ JAIN — ARCHIVE / BUILD 001 / PUNE IN</p>
+  <p>SET IN ARCHIVO &amp; SPLINE SANS MONO</p>
+  <p id="clock">--:--:--</p>
+  <p><a href="mailto:dhwaj.jain2040@gmail.com">CONTACT / dhwaj.jain2040@gmail.com</a></p>
+  <p>WHATSAPP / +91 9049806128 · <a href="https://www.linkedin.com/in/dhwaj-jain-dj2036/">LINKEDIN</a></p>
+</div>
 <!-- ================= TRANSPORT ================= -->
 <div class="transport" role="region" aria-label="Sound transport">
   <audio id="siteAudio" preload="none"></audio>
